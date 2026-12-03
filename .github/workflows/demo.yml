@@ -7,6 +7,8 @@ jobs:
     name: Linux Demo
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v7
       - uses: ./
       - name: Print environment variables exposed by this action
         run: |
@@ -61,6 +63,8 @@ jobs:
     if: github.actor != 'dependabot[bot]'
     runs-on: windows-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v7
       - uses: ./
       - name: Print environment variables exposed by this action
         run: |
@@ -115,6 +119,8 @@ jobs:
     if: github.actor != 'dependabot[bot]'
     runs-on: macos-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v7
       - uses: ./
       - name: Print environment variables exposed by this action
         run: |
