@@ -1,0 +1,9 @@
+name: 'GitHub Environment Variables Action'
+description: 'Expose useful Environment Variables.'
+author: 'step-security'
+runs:
+  using: 'node24'
+  main: 'dist/index.js'
+branding:
+  icon: 'plus-circle'
+  color: 'green'
