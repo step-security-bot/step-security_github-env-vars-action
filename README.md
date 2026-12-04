@@ -70,7 +70,7 @@ For a full list of default environment variables exposed by GitHub see [https://
 
 ```yaml
 steps:
-  - uses: step-security/github-env-vars-action@v1
+  - uses: step-security/github-env-vars-action@v2
   - name: Print environment variables
     run: |
       echo "CI_REPOSITORY_SLUG=$CI_REPOSITORY_SLUG"
